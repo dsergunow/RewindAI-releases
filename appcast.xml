@@ -1,0 +1,14 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>RewindAI</title>
+        <item>
+            <title>1.0</title>
+            <pubDate>Sun, 22 Mar 2026 18:19:13 +0300</pubDate>
+            <sparkle:version>1</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.1</sparkle:minimumSystemVersion>
+            <enclosure url="https://raw.githubusercontent.com/dsergunow/RewindAI-releases/main/RewindAI-1.0.0.dmg" length="11450241" type="application/octet-stream" sparkle:edSignature="A4DZOACAXlx/DbZljI1vrt9v5tdYW4vb6TvoHEsoWg0ayOfmv+CDbuNJZgcmD2kSNTQ9xWic6CWYmpkIPJ/8AQ=="/>
+        </item>
+    </channel>
+</rss>
